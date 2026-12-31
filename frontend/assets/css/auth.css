@@ -1,0 +1,26 @@
+.auth { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.auth-form { display: flex; flex-direction: column; padding: clamp(24px, 5vw, 56px); }
+.auth-form > .brand { color: var(--burgundy); }
+.auth-inner { width: min(400px, 100%); margin: auto; display: grid; gap: 26px; padding: 40px 0; }
+.auth-inner header { display: grid; gap: 8px; }
+
+.auth-story { background: var(--burgundy); color: var(--paper); display: grid; align-content: center; gap: 36px; padding: clamp(32px, 6vw, 88px); }
+.auth-story h2 { font-size: clamp(2rem, 3.6vw, 3.3rem); max-width: 14ch; }
+.auth-story :focus-visible { outline-color: var(--paper); }
+
+/* Try-it list: closing a loop completes the ring. */
+.loops { list-style: none; margin: 0; padding: 0; max-width: 460px; }
+.loops li { border-top: 1px solid rgb(255 252 246 / 0.22); }
+.loops button { width: 100%; display: flex; align-items: center; gap: 16px; padding: 16px 0; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ring { flex: none; width: 22px; height: 22px; }
+.ring circle { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 44 13; transition: stroke-dasharray 450ms ease, fill 300ms 250ms ease; }
+.ring path { fill: none; stroke: var(--burgundy); stroke-width: 2.4; opacity: 0; transition: opacity 200ms 300ms; }
+[aria-pressed="true"] .ring circle { stroke-dasharray: 57 0; fill: currentColor; }
+[aria-pressed="true"] .ring path { opacity: 1; }
+[aria-pressed="true"] span { text-decoration: line-through; opacity: 0.65; }
+.auth-story .note { font-size: 0.9rem; opacity: 0.8; }
+
+@media (max-width: 860px) {
+  .auth { grid-template-columns: 1fr; }
+  .auth-inner { padding: 32px 0; }
+}

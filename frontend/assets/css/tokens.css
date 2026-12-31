@@ -1,0 +1,30 @@
+/* Design tokens: change the look of the whole app here. */
+@font-face { font-family: "DM Sans"; font-weight: 100 1000; font-display: swap;
+  src: url("../fonts/dm-sans-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "DM Sans"; font-weight: 100 1000; font-display: swap;
+  src: url("../fonts/dm-sans-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02FF, U+20A0-20CF; }
+@font-face { font-family: "Playfair Display"; font-weight: 400 900; font-display: swap;
+  src: url("../fonts/playfair-display-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Playfair Display"; font-weight: 400 900; font-display: swap;
+  src: url("../fonts/playfair-display-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02FF, U+20A0-20CF; }
+
+:root {
+  --cream: #f6f0e6;
+  --paper: #fffcf6;
+  --beige: #e8dcc8;
+  --line: #ddd0bb;
+  --ink: #2b1f23;
+  --stone: #6d625d;
+  --burgundy: #6b1d2e;
+  --burgundy-deep: #4c1220;
+  --sage: #4f6144;
+  --danger: #9b2c1f;
+
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+
+  --radius-s: 8px;
+  --radius-l: 18px;
+  --shadow: 0 18px 40px -28px rgb(76 18 32 / 0.35);
+  --ease: 180ms ease;
+}

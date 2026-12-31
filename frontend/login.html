@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · LOOPIN</title>
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+<body>
+  <div class="auth">
+    <main class="auth-form">
+      <a class="brand" href="/">LOOPIN</a>
+      <div class="auth-inner">
+        <header>
+          <h1>Log in</h1>
+          <p class="muted">Pick up where you left off.</p>
+        </header>
+        <p class="alert success" id="notice" role="status" hidden>Password changed. Log in with the new one.</p>
+        <form class="form" id="login-form" method="post">
+          <p class="alert error" data-form-error role="alert" hidden></p>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <span class="error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="128" aria-describedby="password-error">
+            <span class="error" id="password-error"></span>
+          </div>
+          <button class="button" type="submit">Log in</button>
+        </form>
+        <p>New here? <a href="/register.html">Create an account</a></p>
+      </div>
+    </main>
+    <aside class="auth-story">
+      <h2>Never lose track of the little things that matter.</h2>
+      <ul class="loops">
+        <li><button type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9"/><path d="M6.5 11.5l3 3 6-6.5"/></svg><span>Send Maya the money for the concert ticket</span></button></li>
+        <li><button type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9"/><path d="M6.5 11.5l3 3 6-6.5"/></svg><span>Return the library book before Friday</span></button></li>
+        <li><button type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9"/><path d="M6.5 11.5l3 3 6-6.5"/></svg><span>Follow up after the interview</span></button></li>
+        <li><button type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="9"/><path d="M6.5 11.5l3 3 6-6.5"/></svg><span>Renew the passport</span></button></li>
+      </ul>
+      <p class="note">These are examples. Select one to close the loop.</p>
+    </aside>
+  </div>
+  <script type="module" src="/assets/js/pages/login.js"></script>
+</body>
+</html>

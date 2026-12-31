@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activity · LOOPIN</title>
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body data-page="activity">
+  <div class="shell">
+    <header class="sidebar">
+      <a class="brand" href="/home.html">LOOPIN</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/home.html">Home</a>
+        <a href="/commitments.html">Commitments</a>
+        <a href="/follow-ups.html">Follow-ups</a>
+        <a href="/borrow-lend.html">Borrow &amp; Lend</a>
+        <a href="/reminders.html">Reminders <span class="badge" id="alert-count" hidden></span></a>
+        <a href="/calendar.html">Calendar</a>
+        <a href="/search.html">Search</a>
+        <a href="/activity.html" aria-current="page">Activity</a>
+        <a href="/people.html">People</a>
+        <a href="/account.html">Account</a>
+      </nav>
+      <button class="button quiet" id="sign-out" type="button">Sign out</button>
+    </header>
+    <main class="content">
+      <div class="skeleton" id="loading" aria-label="Loading"></div>
+      <div class="panel" id="load-error" hidden>
+        <h2>This page didn't load</h2>
+        <p></p>
+        <button class="button" id="retry" type="button">Try again</button>
+      </div>
+      <div id="page" class="content-body" hidden>
+        <div class="page-head">
+          <h1>Activity</h1>
+          <p class="muted">Everything you've added, changed and completed.</p>
+        </div>
+        <div id="results"></div>
+      </div>
+    </main>
+  </div>
+  <button class="button capture" id="capture" type="button" hidden>Quick capture</button>
+  <script type="module" src="/assets/js/pages/activity.js"></script>
+</body>
+</html>
